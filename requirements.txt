@@ -1,0 +1,4 @@
+aiohttp
+aiosqlite
+requests
+python-telegram-bot
